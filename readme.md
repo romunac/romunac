@@ -30,4 +30,4 @@ Sistemas distribuídos e observabilidade · estruturas de dados e algoritmos · 
 
 ## Contact | Contato
 
-[LinkedIn](https://www.linkedin.com/in/lucas-vinhal-24334a2b3) · [GitHub](https://www.google.com/search?q=https://github.com/romunac) · [ORCID](https://www.google.com/search?q=https://orcid.org/0009-0004-1841-2537)
+[LinkedIn](https://www.linkedin.com/in/lucas-vinhal-24334a2b3) · [ORCID](https://orcid.org/my-orcid?orcid=0009-0004-1841-2537)
